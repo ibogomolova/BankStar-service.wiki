@@ -6,6 +6,6 @@
 - [Диаграмма последовательностей](https://example.com/sequence-diagram)
 - [Диаграмма компонентов](https://example.com/component-diagram)
 
-![Class Diagram](class_diagram.png)
+![Class Diagram](class_diagram.png)---воткнуть диаграммы
 
 [Вернуться к содержанию](README.md)

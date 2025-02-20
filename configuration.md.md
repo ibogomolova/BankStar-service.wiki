@@ -1,6 +1,6 @@
 # Конфигурация
 
-Конфигурация приложения производится через <code>application.properties</code>.</p>
+Конфигурация приложения производится через <code>application.properties</code>:</p>
 ```
 spring.application.name=fintech
 build.version=1.0.0
@@ -20,6 +20,15 @@ spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
 
 spring.liquibase.change-log=classpath:db/changelog-master.yml
+```
+
+А также через <code>liquibase.properties</code>
+```
+changeLogFile=db/changelog-master.yml
+url=jdbc:postgresql://localhost:5432/DynamicRules
+username=bankStar
+password=2222
+driver=org.postgresql.Driver
 ```
 
 [Вернуться к содержанию](README.md)

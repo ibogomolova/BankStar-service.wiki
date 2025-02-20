@@ -9,24 +9,13 @@
     <p>Конфигурация приложения производится через <code>application.properties</code>.</p>
 
     <pre>
-        spring.application.name=fintech
-build.version=1.0.0
-application.fintech_service-db.url=jdbc:h2:file:./src/main/resources/transaction
-#spring.datasource.driver-class-name=org.h2.Driver
-#spring.h2.console.enabled=true
-#spring.h2.console.path=/h2-console
-
-spring.datasource.url=jdbc:postgresql://localhost:5432/DynamicRules
-spring.datasource.username=bankStar
-spring.datasource.password=2222
-spring.datasource.driver-class-name=org.postgresql.Driver
-spring.liquibase.default-schema=public
-
-spring.jpa.hibernate.ddl-auto=validate
-spring.jpa.show-sql=true
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
-
-spring.liquibase.change-log=classpath:db/changelog-master.yml
+        spring.datasource.url=jdbc:postgresql://localhost:5432/yourdb
+        spring.datasource.username=youruser
+        spring.datasource.password=yourpassword
+        spring.jpa.hibernate.ddl-auto=update
+        spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+        spring.application.name=fintech-recommendation-service
+        build.version=1.0
     </pre>
 
     <a href="README.md">Вернуться к содержанию</a>
